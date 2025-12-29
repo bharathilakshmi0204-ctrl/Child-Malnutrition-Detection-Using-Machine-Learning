@@ -2,20 +2,10 @@ Child Malnutrition Detection Using Machine Learning
 
 This project implements a WHO-standardized machine learning framework for early detection of child malnutrition using basic anthropometric data.
 
-📌 Project Overview
-
-The system analyzes age, sex, height, and weight of children (0–59 months) to automatically compute WHO Z-scores and classify nutritional status as:
-
-Normal
-
-Moderately Malnourished
-
-Severely Malnourished
-
-An AI-based recommendation layer provides nutrition guidance for timely intervention.
+intervention.
 
 
-🧠 Algorithms Used
+🧠 Algorithms 
 
 Random Forest
 
