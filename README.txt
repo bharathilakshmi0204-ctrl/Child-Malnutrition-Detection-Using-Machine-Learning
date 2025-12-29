@@ -14,17 +14,6 @@ Severely Malnourished
 
 An AI-based recommendation layer provides nutrition guidance for timely intervention.
 
-📊 Features
-
-WHO-compliant Z-score calculation (WAZ, HAZ, WHZ, BMI-z)
-
-Automated malnutrition classification
-
-Ensemble ML model (Random Forest, XGBoost, CatBoost)
-
-Supports early screening in low-resource settings
-
-Interpretable and clinically aligned results
 
 🧠 Algorithms Used
 
